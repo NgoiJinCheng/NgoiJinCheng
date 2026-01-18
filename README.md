@@ -38,7 +38,7 @@ I graduated with a Diploma in Computer Science (in collaboration with UTM) from 
 
 ---
 ### 📂 E-Portfolio 
-Technology & Information System :
+Technology & Information System :[https://ngoijincheng.github.io/NGOI-JIN-CHENG/]
 
 ---
 
