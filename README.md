@@ -50,4 +50,4 @@ Technology & Information System :[https://ngoijincheng.github.io/NGOI-JIN-CHENG/
 ---
 
 ### 📫 Contact With Me
-- GitHub: [ngoijincheng@graduate.utm.my]
+- Email: [ngoijincheng@graduate.utm.my]
